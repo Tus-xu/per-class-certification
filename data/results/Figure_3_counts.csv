@@ -1,0 +1,5 @@
+﻿model_id,correct_count,legal_wrong,invalid_count,item_count,s_obs,strict_s
+Model01,2960,2557,903,6420,231,231
+Model02,77,25,6318,6420,1,1
+Model03,1081,1584,3755,6420,58,0
+Model04,3253,2787,380,6420,257,0

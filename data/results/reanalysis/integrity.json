@@ -1,0 +1,183 @@
+{
+  "archive": "cd100c5e9fb4b0db5b7bca08f03cc4b2291fbc9242d6b9cacc99e16b2f29e3ec",
+  "run_lock": "f9e4ce8766fe3428a17aadafe165498d62a964767e5def68bc4fa3b2ca4e2e01",
+  "committed_hashes": 5325,
+  "scores": 72,
+  "reparsed": 330828,
+  "disagreements": 0,
+  "panels": [
+    {
+      "model": "Model01",
+      "dataset": "CLINC150",
+      "requests": 14539,
+      "K": 150,
+      "Ke": 147
+    },
+    {
+      "model": "Model01",
+      "dataset": "BANKING77",
+      "requests": 9690,
+      "K": 77,
+      "Ke": 72
+    },
+    {
+      "model": "Model01",
+      "dataset": "MASSIVE_enUS",
+      "requests": 3843,
+      "K": 60,
+      "Ke": 28
+    },
+    {
+      "model": "Model01",
+      "dataset": "medmentions_full",
+      "requests": 18692,
+      "K": 127,
+      "Ke": 94
+    },
+    {
+      "model": "Model01",
+      "dataset": "redocred",
+      "requests": 11083,
+      "K": 96,
+      "Ke": 66
+    },
+    {
+      "model": "Model01",
+      "dataset": "maven",
+      "requests": 24860,
+      "K": 168,
+      "Ke": 128
+    },
+    {
+      "model": "Model02",
+      "dataset": "CLINC150",
+      "requests": 14539,
+      "K": 150,
+      "Ke": 147
+    },
+    {
+      "model": "Model02",
+      "dataset": "BANKING77",
+      "requests": 9690,
+      "K": 77,
+      "Ke": 72
+    },
+    {
+      "model": "Model02",
+      "dataset": "MASSIVE_enUS",
+      "requests": 3843,
+      "K": 60,
+      "Ke": 28
+    },
+    {
+      "model": "Model02",
+      "dataset": "medmentions_full",
+      "requests": 18692,
+      "K": 127,
+      "Ke": 94
+    },
+    {
+      "model": "Model02",
+      "dataset": "redocred",
+      "requests": 11083,
+      "K": 96,
+      "Ke": 66
+    },
+    {
+      "model": "Model02",
+      "dataset": "maven",
+      "requests": 24860,
+      "K": 168,
+      "Ke": 128
+    },
+    {
+      "model": "Model03",
+      "dataset": "CLINC150",
+      "requests": 14539,
+      "K": 150,
+      "Ke": 147
+    },
+    {
+      "model": "Model03",
+      "dataset": "BANKING77",
+      "requests": 9690,
+      "K": 77,
+      "Ke": 72
+    },
+    {
+      "model": "Model03",
+      "dataset": "MASSIVE_enUS",
+      "requests": 3843,
+      "K": 60,
+      "Ke": 28
+    },
+    {
+      "model": "Model03",
+      "dataset": "medmentions_full",
+      "requests": 18692,
+      "K": 127,
+      "Ke": 94
+    },
+    {
+      "model": "Model03",
+      "dataset": "redocred",
+      "requests": 11083,
+      "K": 96,
+      "Ke": 66
+    },
+    {
+      "model": "Model03",
+      "dataset": "maven",
+      "requests": 24860,
+      "K": 168,
+      "Ke": 128
+    },
+    {
+      "model": "Model04",
+      "dataset": "CLINC150",
+      "requests": 14539,
+      "K": 150,
+      "Ke": 147
+    },
+    {
+      "model": "Model04",
+      "dataset": "BANKING77",
+      "requests": 9690,
+      "K": 77,
+      "Ke": 72
+    },
+    {
+      "model": "Model04",
+      "dataset": "MASSIVE_enUS",
+      "requests": 3843,
+      "K": 60,
+      "Ke": 28
+    },
+    {
+      "model": "Model04",
+      "dataset": "medmentions_full",
+      "requests": 18692,
+      "K": 127,
+      "Ke": 94
+    },
+    {
+      "model": "Model04",
+      "dataset": "redocred",
+      "requests": 11083,
+      "K": 96,
+      "Ke": 66
+    },
+    {
+      "model": "Model04",
+      "dataset": "maven",
+      "requests": 24860,
+      "K": 168,
+      "Ke": 128
+    }
+  ],
+  "versions": {
+    "python": "3.10.11 (tags/v3.10.11:7d4cc5a, Apr  5 2023, 00:38:17) [MSC v.1929 64 bit (AMD64)]",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3"
+  }
+}

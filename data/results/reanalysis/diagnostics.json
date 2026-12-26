@@ -1,0 +1,195 @@
+{
+  "records": 888,
+  "assignment": {
+    "all": 666,
+    "development": 357,
+    "validation": 309
+  },
+  "disagreements_with_count": 0,
+  "types": {
+    "code_k": {
+      "0": {
+        "n": 391,
+        "delta6": -1.0471417521700835e-06
+      },
+      "1a": {
+        "n": 23,
+        "delta6": -1.2636215364320331e-08
+      },
+      "1b": {
+        "n": 51,
+        "delta6": -6.985935561369676e-05
+      },
+      "2a": {
+        "n": 255,
+        "delta6": 0.045953419135438864
+      },
+      "2b": {
+        "n": 54,
+        "delta6": 0.054248089992045334
+      },
+      "3": {
+        "n": 93,
+        "delta6": 0.08455821420907758
+      },
+      "4a": {
+        "n": 7,
+        "delta6": 0.11223819212446365
+      },
+      "4b": {
+        "n": 14,
+        "delta6": 0.06676154493606237
+      }
+    },
+    "code_e": {
+      "0": {
+        "n": 391,
+        "delta6": -1.0471417521700835e-06
+      },
+      "1a": {
+        "n": 23,
+        "delta6": -1.2636215364320331e-08
+      },
+      "1b": {
+        "n": 51,
+        "delta6": -6.985935561369676e-05
+      },
+      "2a": {
+        "n": 102,
+        "delta6": 0.09590077676519815
+      },
+      "2b": {
+        "n": 207,
+        "delta6": 0.004894408901121801
+      },
+      "3": {
+        "n": 93,
+        "delta6": 0.08455821420907758
+      },
+      "4a": {
+        "n": 7,
+        "delta6": 0.11223819212446365
+      },
+      "4b": {
+        "n": 14,
+        "delta6": 0.06676154493606237
+      }
+    }
+  },
+  "edge_recurrence": {
+    "2a": {
+      "n": 255,
+      "records_with_edges": 255,
+      "edges": 662,
+      "recur": 253,
+      "record_mean": 0.37516339869281046,
+      "sources": [
+        "MASSIVE",
+        "Wikipedia"
+      ]
+    },
+    "2b": {
+      "n": 54,
+      "records_with_edges": 34,
+      "edges": 102,
+      "recur": 29,
+      "record_mean": 0.28431372549019607,
+      "sources": [
+        "Wikipedia"
+      ]
+    }
+  },
+  "overlap": {
+    "strata": 13,
+    "panels": 3,
+    "n": 102,
+    "high": 0.42963980463980467,
+    "low": 0.2611111111111111,
+    "difference": 0.1685286935286935,
+    "panel_difference": 0.17583774250440917,
+    "by_panel": {
+      "redocred/Model04": 0.19444444444444442,
+      "maven/Model01": 0.19543650793650796,
+      "maven/Model04": 0.13763227513227513
+    }
+  },
+  "pi": {
+    "1.5_True": {
+      "n": 21,
+      "above_again": 18,
+      "sources": [
+        "Wikipedia"
+      ],
+      "by_source": {
+        "Wikipedia": [
+          18,
+          21
+        ],
+        "MASSIVE": [
+          0,
+          0
+        ]
+      }
+    },
+    "1.5_False": {
+      "n": 93,
+      "above_again": 3,
+      "sources": [
+        "MASSIVE",
+        "Wikipedia"
+      ],
+      "by_source": {
+        "Wikipedia": [
+          2,
+          44
+        ],
+        "MASSIVE": [
+          1,
+          49
+        ]
+      }
+    },
+    "2_True": {
+      "n": 14,
+      "above_again": 10,
+      "sources": [
+        "Wikipedia"
+      ],
+      "by_source": {
+        "Wikipedia": [
+          10,
+          14
+        ],
+        "MASSIVE": [
+          0,
+          0
+        ]
+      }
+    },
+    "2_False": {
+      "n": 100,
+      "above_again": 1,
+      "sources": [
+        "MASSIVE",
+        "Wikipedia"
+      ],
+      "by_source": {
+        "Wikipedia": [
+          1,
+          51
+        ],
+        "MASSIVE": [
+          0,
+          49
+        ]
+      }
+    }
+  },
+  "overall": 0.34056142427503033,
+  "by_dataset": {
+    "MASSIVE_enUS": -0.015492469674914466,
+    "redocred": 0.08968940869834396,
+    "maven": 0.9474873338016614
+  },
+  "without_maven": 0.03709846951171475
+}

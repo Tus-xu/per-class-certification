@@ -1,0 +1,171 @@
+{
+  "models": {
+    "Model01": {
+      "model_id": "Model01",
+      "repo": "Qwen/Qwen3-8B",
+      "revision": "b968826d9c46dd6066d109eabc6255188de91218",
+      "precision": "bf16",
+      "thinking": "false",
+      "tree_sha256": "e47b9aca03bbdb25886318a0f1bea76e13303f2971c21ecb8e0ffe69029172bb",
+      "local_path": "models/Model01_Qwen3-8B",
+      "file_count": 15,
+      "files": {
+        "config.json": "f7c4eadfbbf522470667b797a3c89be2524832d2d599797248dc304fff447c30",
+        "LICENSE": "832dd9e00a68dd83b3c3fb9f5588dad7dcf337a0db50f7d9483f310cd292e92e",
+        ".gitattributes": "34448b82c17d60fec9b65b1f093c115ddbaadc04beb1b0140b6bfed2e012a930",
+        "README.md": "0f36caaff9c2516411a7738db384606263ba653c1e63e61d72f511606164d5a6",
+        "generation_config.json": "2325da0f15bb848e018c5ae071b7943332e9f871d6b60e2ed22ca97d4cb993d2",
+        "model.safetensors.index.json": "f9fdbcb91c23971c13ec5d5f2573d2349e8f61f2f049371ec699281748fdb1bc",
+        "merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+        "tokenizer_config.json": "d5d09f07b48c3086c508b30d1c9114bd1189145b74e982a265350c923acd8101",
+        "vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+        "tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+        "model-00005-of-00005.safetensors": "20c2d6366ab85c90786ccdd829cd2b9e7d30ef3b2ebbb998280e7e4014b542ff",
+        "model-00004-of-00005.safetensors": "b5ee7de71fbf17db3d5704e0c8f2bc7d005ca9e1d7ca2aeb19827b0cfcaa917a",
+        "model-00003-of-00005.safetensors": "c5185c4794be2d8a9784d5753c9922db38df478ce11f9ed0b415b7304d896836",
+        "model-00002-of-00005.safetensors": "5991236cea6fe21f3d43cab0f0e84448734fbbe0789816202989f2ddc9d18282",
+        "model-00001-of-00005.safetensors": "31d6a825ae35f11fb85b195b4c42c146c051e446433125a215336abdf95cbf5f"
+      },
+      "model_lock_hash": "e42649528765a65a111cafe6e08d21978827a52ba2313f8705fa645e7581b963",
+      "enforce_eager": true
+    },
+    "Model02": {
+      "model_id": "Model02",
+      "repo": "ibm-granite/granite-4.1-8b",
+      "revision": "1504002f650e656a0a3789d99574df12e3e94ed0",
+      "precision": "bf16",
+      "thinking": "not_applicable",
+      "tree_sha256": "0aab0c19d0d8cbc9c93ad17006065a885840444c602c94e0bb62ca10be83a6e7",
+      "local_path": "models/Model02_Granite-4.1-8B",
+      "file_count": 16,
+      "files": {
+        "README.md": "218ca03fa60c23052fd4eba9fce500649360caa1eef30757e4aa2ce4b3390691",
+        "chat_template.jinja": "fed2756d2d24e127b951dcf139d0b03ab7db8ef23a456128ebc9c2db4901d476",
+        ".gitattributes": "11ad7efa24975ee4b0c3c3a38ed18737f0658a5f75a0a96787b576a78a023361",
+        "generation_config.json": "9117fb03fed79dbb459373edeef9a3eec966bce52a1842e03a6716e83117f0d1",
+        "config.json": "dea9d856cb57018117fe2fe3366f37cb4aa39424890061db2c0045a6a4efbda0",
+        "merges.txt": "b6fe424e334903f7fb84d3a106d9730455f4744b9fe3c21ee136d97a00e72502",
+        "model.safetensors.index.json": "cedf63db80bf5bbd8f9f1656573458b881b2604712abf97162b0cb2b70d8fdcb",
+        "special_tokens_map.json": "c08676c49fd7969a3130f72be6d4bf34da66aa484a6e21dffe359893a1bd5f2e",
+        "model.sig": "509b178a0eac202a7444cbdaa88dff96557f029151d2affd96fe91e3b8717f10",
+        "tokenizer_config.json": "a5ec5daab12ba090a90f3dd169c8f9c275557013a87b9c1258dc7cb497a35c86",
+        "tokenizer.json": "5b40c387950fcf524e3922355772b1d27e0ef652b6140c1f331a0efc3066aad2",
+        "vocab.json": "8af71076de8b0b626eed0f4c984faf0a7c062479164b2a31308a948524d4f69c",
+        "model-00004-of-00004.safetensors": "147d13d976e8e745a528ecf5502db576560df84b7509e429a99e4d9057fede70",
+        "model-00002-of-00004.safetensors": "ba194eb766809c2fac3049c0fcadb96bdc8f0febf4b8e6f55c852cc5005ab611",
+        "model-00001-of-00004.safetensors": "c42533bcfa8b5bdfc96e722f4c70704b4ecd31227162529453d280d07c0091ac",
+        "model-00003-of-00004.safetensors": "168153b305f14bdeeab426fbdb8b0abb8c75203b2239e1a0cbf90c15f2b74f5a"
+      },
+      "model_lock_hash": "a5bf3d7abbda736947823d663debedad20611b0eb66a3ddf6f39f54f7fb47361",
+      "enforce_eager": true
+    },
+    "Model03": {
+      "model_id": "Model03",
+      "repo": "zai-org/glm-4-9b-chat-hf",
+      "revision": "8599336fc6c125203efb2360bfaf4c80eef1d1bf",
+      "precision": "bf16",
+      "thinking": "not_applicable",
+      "tree_sha256": "2f4c59cff3f18d5f8d7d4991a8293da89b4e72169242ff431777e5f72d06944f",
+      "local_path": "models/Model03_GLM-4-9B-Chat-HF",
+      "file_count": 14,
+      "files": {
+        "generation_config.json": "1871e89e9388f22b0704fb4d498311e67fda1e812adc066543b09a05a4da3667",
+        "config.json": "8ec64bc0dff4835a800b9eceb059e2b8263f783c898812175aa1ccdda074f596",
+        "README.md": "e05250d1144939d6f067f196dfee7fe49e7f483d729fba8e73c94b48dc495c52",
+        "LICENSE": "d13f50f252706283b7495f659545d907d8b2e40cec5ae9c0e428450ee57c1868",
+        ".gitattributes": "9268fa177bf26729cfb26bad79117c30f10f121d12adad641688ddadbb234aeb",
+        "configuration.json": "9aab662b490910d41e19e7a4599f97f2027f738407ecf35179b0035b6c012d32",
+        "README_zh.md": "8abcd47a03ca2fb4f4293ff20b37138a838b411049f85069960e3ae1a9bf0fb3",
+        "model.safetensors.index.json": "a487cf9538612b812f03e35621c32d97df19e26197c348c44fd74601fa0c6b9b",
+        "tokenizer_config.json": "5ac39fe659e4fafd9e93dc158883590a73339ced96e1a91c767cd12a9cb3f8df",
+        "tokenizer.json": "8a7269d6daa6328de533def0082ff9d3a825bb89036cbcc665c324f941f67fbf",
+        "model-00001-of-00004.safetensors": "36b42739ee927f68ec00fbb329b78938784654b4269b6ef68e6c0f86244fe8fe",
+        "model-00004-of-00004.safetensors": "02e9f256892a30b5e1c1176b0fff19d143f7944432529f16f2c7e8bb0d8106a0",
+        "model-00003-of-00004.safetensors": "b5e6131e4059dcd8f29b006c8d951684fdf2a89cc79132d74e1b071a42fb9cae",
+        "model-00002-of-00004.safetensors": "029329f34bb73bd71b7e5f6391c62383d6bf888b88d4168fb7c416ea283da3f7"
+      },
+      "model_lock_hash": "bacd1f7f6d67036ef1cce05d3a4fe08dcdd59ccd28bf33971f989e18c7d8c73f",
+      "enforce_eager": true
+    },
+    "Model04": {
+      "model_id": "Model04",
+      "repo": "mistralai/Ministral-3-8B-Instruct-2512-BF16",
+      "revision": "fb3313d27dd71163eb24636a1845883489b542f2",
+      "precision": "bf16",
+      "thinking": "not_applicable",
+      "tree_sha256": "79fcdd90c7165cece5c2a7568e74368dc07c750c1261dbcb0145dbb207ad5f99",
+      "local_path": "models/Model04_Ministral-3-8B-BF16",
+      "file_count": 18,
+      "files": {
+        "SYSTEM_PROMPT.txt": "0a735af35f974ddfc9fc87c6cb64ee096e833a22deeba131b84463d7efc23544",
+        "generation_config.json": "e0923390059f84a9180b00e5501778acc45ea9856cd7f2fd68208b360927c677",
+        "config.json": "3953b565385881fe1e80980fa8f797ffef5dbcc170851b5f90d60ddcb1905f58",
+        ".gitattributes": "07b3b4b04ce1da1f27be4f1ff90006c9b8ace80cc0eb81bdd182a11257f4498c",
+        "chat_template.jinja": "338c134a61cf54e1d250a8f6c2e974c788c14ae97dd6e7b2491d5446ec472490",
+        "README.md": "f390689977775d8ee2196a56d469f77293a1a33400069a6a2a00c5dc95f53510",
+        "model.safetensors.index.json": "639a9c27a864b0be21e9e0fd1313f120d24c45563723797ebf611c6fce75b822",
+        "params.json": "81b8377f36c5b3d60900b333214d85160a0500b84576e969092c6fd214f69538",
+        "processor_config.json": "ece2373c2ae391bce18785a1810543bc6173a1f28b6767cffab2c35dbea5f002",
+        "special_tokens_map.json": "0a5c981e8c5c6f8886ee007a6d4543a0be6b221cb9ca32a8709384a4c6fc8cbb",
+        "tokenizer_config.json": "9ea1ba673223b06cbb2ad13af6c01b44aa45f2a17da7c7da7829048f325b41cc",
+        "tekken.json": "600bb27946565481ecf51ba8aee252e49b9a68507866080ac9c30185bb312843",
+        "tokenizer.json": "d5f6046775b112f0e2d456ee9dba450684ab964fe5c4e231599bdc6773028135",
+        "model-00004-of-00004.safetensors": "fa80e52af465c5644b18b623eeeebb1d50e47dafbee73816bf26f2473f88d369",
+        "model-00002-of-00004.safetensors": "18275e4c8413d0ed4b0cb8380fe1fd4faeee34189960fdd92ef5b0d3f4ed1b98",
+        "model-00001-of-00004.safetensors": "95f4da19c81e6a06d4f0c61cac3dfdd85ef463a7955473dc4c07e570fd2342f9",
+        "model-00003-of-00004.safetensors": "980d1d3635ae29a6e629e2f7ad589c882eba270c3f66da74da4f8ccb11845687",
+        "consolidated.safetensors": "44db184fe2b0b08edea6370ad8403d7b17d604d38127133f50a3da111a874eca"
+      },
+      "model_lock_hash": "14f50ad1ed2bd300509f81859c1bb47a987d278d6736e79bac1e0b039f0b7e0e",
+      "enforce_eager": true,
+      "limit_mm_per_prompt": {
+        "image": 0
+      }
+    }
+  },
+  "generation": {
+    "engine": "vllm",
+    "engine_version": "0.20.1+cu129",
+    "tensor_parallel_size": 1,
+    "max_model_len": 4096,
+    "max_new_tokens": 32,
+    "gpu_memory_utilization": 0.88,
+    "generation_config": "auto",
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "top_k": -1,
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "seed": 20261210,
+    "n": 1
+  },
+  "generation_lock_hash": "ea67bceb23bee3dee67587292425ccc6ed7b7ae6cf986ab55c6ddf515f61b7d4",
+  "checks": [
+    {
+      "model_id": "Model01",
+      "file_count": 15,
+      "tree_sha256": "e47b9aca03bbdb25886318a0f1bea76e13303f2971c21ecb8e0ffe69029172bb",
+      "model_lock_hash": "e42649528765a65a111cafe6e08d21978827a52ba2313f8705fa645e7581b963"
+    },
+    {
+      "model_id": "Model02",
+      "file_count": 16,
+      "tree_sha256": "0aab0c19d0d8cbc9c93ad17006065a885840444c602c94e0bb62ca10be83a6e7",
+      "model_lock_hash": "a5bf3d7abbda736947823d663debedad20611b0eb66a3ddf6f39f54f7fb47361"
+    },
+    {
+      "model_id": "Model03",
+      "file_count": 14,
+      "tree_sha256": "2f4c59cff3f18d5f8d7d4991a8293da89b4e72169242ff431777e5f72d06944f",
+      "model_lock_hash": "bacd1f7f6d67036ef1cce05d3a4fe08dcdd59ccd28bf33971f989e18c7d8c73f"
+    },
+    {
+      "model_id": "Model04",
+      "file_count": 18,
+      "tree_sha256": "79fcdd90c7165cece5c2a7568e74368dc07c750c1261dbcb0145dbb207ad5f99",
+      "model_lock_hash": "14f50ad1ed2bd300509f81859c1bb47a987d278d6736e79bac1e0b039f0b7e0e"
+    }
+  ]
+}

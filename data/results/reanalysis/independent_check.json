@@ -1,0 +1,24 @@
+{
+  "main": {
+    "quad_warnings": 0,
+    "max_err_jeff_probability": 1.7041923427996153e-13,
+    "max_err_predicted_count": 5.314859663485549e-12,
+    "jeff_allocations_checked": 2424,
+    "fixed_changes": 0,
+    "all_changes": 0,
+    "max_loss_vs_forward_optimum": 1.4210854715202004e-13,
+    "finite_pool_checks": 8560,
+    "max_err_finite": 2.220446049250313e-16
+  },
+  "tau30": {
+    "quad_warnings": 1,
+    "max_err_jeff_probability": 3.049782648645305e-13,
+    "max_err_predicted_count": 1.1169731806148775e-11,
+    "jeff_allocations_checked": 2424,
+    "fixed_changes": 0,
+    "all_changes": 0,
+    "max_loss_vs_forward_optimum": 9.947598300641403e-14,
+    "finite_pool_checks": 8560,
+    "max_err_finite": 2.220446049250313e-16
+  }
+}

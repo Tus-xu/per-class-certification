@@ -1,0 +1,129 @@
+dataset_id	label_id	label_name	semantic_label	train_raw_positions_with_label	train_multilabel_positions_with_label	train_single_label_instances	train_single_label_distinct_PMID	pilot_groups	target_groups	reserve_groups	eligible_12_24_24	semantic_primary_eligible	cap_pilot_48	cap_target_96	cap_reserve_96	eligible_capped_total
+medmentions_full	T001	Organism	1	582	0	582	219	52	79	88	1	1	48	79	88	215
+medmentions_full	T002	Plant	1	1114	0	1114	154	36	51	67	1	1	36	51	67	154
+medmentions_full	T004	Fungus	1	358	0	358	63	12	29	22	0	0	12	29	22	0
+medmentions_full	T005	Virus	1	705	0	705	103	24	40	39	1	1	24	40	39	103
+medmentions_full	T007	Bacterium	1	1128	2	1126	186	39	70	77	1	1	39	70	77	186
+medmentions_full	T008	Animal	1	252	0	252	145	38	53	54	1	1	38	53	54	145
+medmentions_full	T010	Vertebrate	1	13	0	13	11	3	3	5	0	0	3	3	5	0
+medmentions_full	T011	Amphibian	1	20	0	20	7	1	3	3	0	0	1	3	3	0
+medmentions_full	T012	Bird	1	264	0	264	31	14	12	5	0	0	14	12	5	0
+medmentions_full	T013	Fish	1	158	0	158	26	5	7	14	0	0	5	7	14	0
+medmentions_full	T014	Reptile	1	18	0	18	2	1	1	0	0	0	1	1	0	0
+medmentions_full	T015	Mammal	1	1359	0	1359	380	94	136	150	1	1	48	96	96	240
+medmentions_full	T016	Human	1	437	0	437	264	67	92	105	1	1	48	92	96	236
+medmentions_full	T017	Anatomical Structure	1	83	0	83	45	11	21	13	0	0	11	21	13	0
+medmentions_full	T018	Embryonic Structure	1	174	0	174	52	17	20	15	0	0	17	20	15	0
+medmentions_full	T019	Congenital Abnormality	1	212	24	188	61	16	19	26	0	0	16	19	26	0
+medmentions_full	T020	Acquired Abnormality	1	105	0	105	45	9	20	16	0	0	9	20	16	0
+medmentions_full	T021	Fully Formed Anatomical Structure	1	1	0	1	1	0	0	1	0	0	0	0	1	0
+medmentions_full	T022	Body System	1	317	0	317	147	29	55	63	1	1	29	55	63	147
+medmentions_full	T023	Body Part, Organ, or Organ Component	1	3931	0	3931	831	191	308	332	1	1	48	96	96	240
+medmentions_full	T024	Tissue	1	1000	0	1000	394	92	142	160	1	1	48	96	96	240
+medmentions_full	T025	Cell	1	3352	0	3352	629	147	225	257	1	1	48	96	96	240
+medmentions_full	T026	Cell Component	1	937	0	937	259	61	83	115	1	1	48	83	96	227
+medmentions_full	T028	Gene or Genome	1	2839	8	2831	435	111	151	173	1	1	48	96	96	240
+medmentions_full	T029	Body Location or Region	1	733	0	733	298	62	120	116	1	1	48	96	96	240
+medmentions_full	T030	Body Space or Junction	1	362	0	362	138	34	54	50	1	1	34	54	50	138
+medmentions_full	T031	Body Substance	1	775	0	775	306	67	124	115	1	1	48	96	96	240
+medmentions_full	T032	Organism Attribute	1	2089	0	2089	816	205	276	335	1	1	48	96	96	240
+medmentions_full	T033	Finding	1	9508	0	9508	2107	509	740	858	1	1	48	96	96	240
+medmentions_full	T034	Laboratory or Test Result	1	587	0	587	264	74	89	101	1	1	48	89	96	233
+medmentions_full	T037	Injury or Poisoning	1	1082	1	1081	326	67	111	148	1	1	48	96	96	240
+medmentions_full	T038	Biologic Function	1	637	0	637	311	83	104	124	1	1	48	96	96	240
+medmentions_full	T039	Physiologic Function	1	810	1	809	363	96	125	142	1	1	48	96	96	240
+medmentions_full	T040	Organism Function	1	1708	0	1708	648	165	221	262	1	1	48	96	96	240
+medmentions_full	T041	Mental Process	1	1654	0	1654	469	117	173	179	1	1	48	96	96	240
+medmentions_full	T042	Organ or Tissue Function	1	1057	0	1057	385	99	124	162	1	1	48	96	96	240
+medmentions_full	T043	Cell Function	1	1959	0	1959	504	115	173	216	1	1	48	96	96	240
+medmentions_full	T044	Molecular Function	1	2136	0	2136	623	144	227	252	1	1	48	96	96	240
+medmentions_full	T045	Genetic Function	1	2157	0	2157	582	145	195	242	1	1	48	96	96	240
+medmentions_full	T046	Pathologic Function	1	2386	1	2385	801	200	273	328	1	1	48	96	96	240
+medmentions_full	T047	Disease or Syndrome	1	7099	27	7072	1159	282	420	457	1	1	48	96	96	240
+medmentions_full	T048	Mental or Behavioral Dysfunction	1	1152	0	1152	214	47	69	98	1	1	47	69	96	212
+medmentions_full	T049	Cell or Molecular Dysfunction	1	368	0	368	173	40	57	76	1	1	40	57	76	173
+medmentions_full	T050	Experimental Model of Disease	1	189	0	189	93	18	36	39	1	1	18	36	39	93
+medmentions_full	T051	Event	1	166	0	166	87	27	30	30	1	1	27	30	30	87
+medmentions_full	T052	Activity	1	4308	0	4308	1573	387	560	626	1	1	48	96	96	240
+medmentions_full	T053	Behavior	1	273	0	273	118	31	42	45	1	1	31	42	45	118
+medmentions_full	T054	Social Behavior	1	569	0	569	221	61	65	95	1	1	48	65	95	208
+medmentions_full	T055	Individual Behavior	1	572	0	572	202	54	66	82	1	1	48	66	82	196
+medmentions_full	T056	Daily or Recreational Activity	1	448	0	448	124	36	44	44	1	1	36	44	44	124
+medmentions_full	T057	Occupational Activity	1	542	0	542	280	77	99	104	1	1	48	96	96	240
+medmentions_full	T058	Health Care Activity	1	3294	0	3294	1091	275	370	446	1	1	48	96	96	240
+medmentions_full	T059	Laboratory Procedure	1	3124	126	2998	922	231	313	378	1	1	48	96	96	240
+medmentions_full	T060	Diagnostic Procedure	1	2591	12	2579	656	150	233	273	1	1	48	96	96	240
+medmentions_full	T061	Therapeutic or Preventive Procedure	1	7029	1	7028	1294	312	454	528	1	1	48	96	96	240
+medmentions_full	T062	Research Activity	1	5225	182	5043	1768	439	615	714	1	1	48	96	96	240
+medmentions_full	T063	Molecular Biology Research Technique	1	692	115	577	284	68	98	118	1	1	48	96	96	240
+medmentions_full	T064	Governmental or Regulatory Activity	1	115	2	113	51	11	14	26	0	0	11	14	26	0
+medmentions_full	T065	Educational Activity	1	328	4	324	98	20	43	35	1	1	20	43	35	98
+medmentions_full	T066	Machine Activity	1	176	4	172	72	13	33	26	1	1	13	33	26	72
+medmentions_full	T067	Phenomenon or Process	1	1219	0	1219	528	133	186	209	1	1	48	96	96	240
+medmentions_full	T068	Human-caused Phenomenon or Process	1	168	1	167	99	24	31	44	1	1	24	31	44	99
+medmentions_full	T069	Environmental Effect of Humans	1	132	5	127	38	5	13	20	0	0	5	13	20	0
+medmentions_full	T070	Natural Phenomenon or Process	1	1734	1	1733	586	140	211	235	1	1	48	96	96	240
+medmentions_full	T071	Entity	1	64	0	64	51	15	15	21	0	0	15	15	21	0
+medmentions_full	T072	Physical Object	1	31	0	31	16	6	7	3	0	0	6	7	3	0
+medmentions_full	T073	Manufactured Object	1	2269	918	1351	367	85	130	152	1	1	48	96	96	240
+medmentions_full	T074	Medical Device	1	1443	0	1443	344	81	125	138	1	1	48	96	96	240
+medmentions_full	T075	Research Device	1	205	0	205	121	31	43	47	1	1	31	43	47	121
+medmentions_full	T077	Conceptual Entity	1	1769	0	1769	878	238	303	337	1	1	48	96	96	240
+medmentions_full	T078	Idea or Concept	1	5553	0	5553	1686	410	587	689	1	1	48	96	96	240
+medmentions_full	T079	Temporal Concept	1	6091	0	6091	1567	384	562	621	1	1	48	96	96	240
+medmentions_full	T080	Qualitative Concept	1	18681	0	18681	2473	609	866	998	1	1	48	96	96	240
+medmentions_full	T081	Quantitative Concept	1	11882	76	11806	2058	509	734	815	1	1	48	96	96	240
+medmentions_full	T082	Spatial Concept	1	4602	0	4602	1369	342	485	542	1	1	48	96	96	240
+medmentions_full	T083	Geographic Area	1	1722	0	1722	514	125	178	211	1	1	48	96	96	240
+medmentions_full	T085	Molecular Sequence	1	41	0	41	26	9	9	8	0	0	9	9	8	0
+medmentions_full	T086	Nucleotide Sequence	1	380	20	360	119	34	33	52	1	1	34	33	52	119
+medmentions_full	T087	Amino Acid Sequence	1	216	0	216	79	20	23	36	0	0	20	23	36	0
+medmentions_full	T088	Carbohydrate Sequence	1	0	0	0	0	0	0	0	0	0	0	0	0	0
+medmentions_full	T089	Regulation or Law	1	56	0	56	29	8	11	10	0	0	8	11	10	0
+medmentions_full	T090	Occupation or Discipline	1	330	0	330	197	47	78	72	1	1	47	78	72	197
+medmentions_full	T091	Biomedical Occupation or Discipline	1	537	0	537	293	78	119	96	1	1	48	96	96	240
+medmentions_full	T092	Organization	1	261	75	186	96	21	35	40	1	1	21	35	40	96
+medmentions_full	T093	Health Care Related Organization	1	1082	702	380	189	51	63	75	1	1	48	63	75	186
+medmentions_full	T094	Professional Society	1	23	0	23	13	2	7	4	0	0	2	7	4	0
+medmentions_full	T095	Self-help or Relief Organization	1	12	0	12	7	2	2	3	0	0	2	2	3	0
+medmentions_full	T096	Group	1	584	0	584	270	62	100	108	1	1	48	96	96	240
+medmentions_full	T097	Professional or Occupational Group	1	1099	0	1099	362	99	126	137	1	1	48	96	96	240
+medmentions_full	T098	Population Group	1	3675	0	3675	969	248	331	390	1	1	48	96	96	240
+medmentions_full	T099	Family Group	1	412	0	412	129	38	50	41	1	1	38	50	41	129
+medmentions_full	T100	Age Group	1	1272	0	1272	370	100	119	151	1	1	48	96	96	240
+medmentions_full	T101	Patient or Disabled Group	1	3854	0	3854	917	220	326	371	1	1	48	96	96	240
+medmentions_full	T102	Group Attribute	1	89	0	89	56	15	21	20	0	0	15	21	20	0
+medmentions_full	T103	Chemical	1	156	0	156	67	13	28	26	1	1	13	28	26	67
+medmentions_full	T104	Chemical Viewed Structurally	1	494	114	380	136	29	49	58	1	1	29	49	58	136
+medmentions_full	T109	Organic Chemical	1	6016	4586	1430	316	71	110	135	1	1	48	96	96	240
+medmentions_full	T114	Nucleic Acid, Nucleoside, or Nucleotide	1	1574	1054	520	153	35	60	58	1	1	35	60	58	153
+medmentions_full	T116	Amino Acid, Peptide, or Protein	1	9196	8511	685	188	38	68	82	1	1	38	68	82	188
+medmentions_full	T120	Chemical Viewed Functionally	1	196	5	191	109	30	34	45	1	1	30	34	45	109
+medmentions_full	T121	Pharmacologic Substance	1	6872	5368	1504	425	115	146	164	1	1	48	96	96	240
+medmentions_full	T122	Biomedical or Dental Material	1	950	325	625	143	37	48	58	1	1	37	48	58	143
+medmentions_full	T123	Biologically Active Substance	1	5929	5535	394	159	45	50	64	1	1	45	50	64	159
+medmentions_full	T125	Hormone	1	506	483	23	17	3	4	10	0	0	3	4	10	0
+medmentions_full	T126	Enzyme	1	2325	2325	0	0	0	0	0	0	0	0	0	0	0
+medmentions_full	T127	Vitamin	1	263	261	2	1	0	0	1	0	0	0	0	1	0
+medmentions_full	T129	Immunologic Factor	1	1928	1759	169	79	20	29	30	1	1	20	29	30	79
+medmentions_full	T130	Indicator, Reagent, or Diagnostic Aid	1	813	559	254	117	27	40	50	1	1	27	40	50	117
+medmentions_full	T131	Hazardous or Poisonous Substance	1	900	688	212	67	17	20	30	0	0	17	20	30	0
+medmentions_full	T167	Substance	1	1068	0	1068	401	95	153	153	1	1	48	96	96	240
+medmentions_full	T168	Food	1	856	67	789	157	40	52	65	1	1	40	52	65	157
+medmentions_full	T169	Functional Concept	1	14230	0	14230	2390	586	837	967	1	1	48	96	96	240
+medmentions_full	T170	Intellectual Product	1	5764	385	5379	1408	361	464	583	1	1	48	96	96	240
+medmentions_full	T171	Language	1	63	0	63	21	6	5	10	0	0	6	5	10	0
+medmentions_full	T184	Sign or Symptom	1	1172	0	1172	406	104	132	170	1	1	48	96	96	240
+medmentions_full	T185	Classification	1	753	0	753	317	76	112	129	1	1	48	96	96	240
+medmentions_full	T190	Anatomical Abnormality	1	144	3	141	66	20	17	29	0	0	20	17	29	0
+medmentions_full	T191	Neoplastic Process	1	2968	0	2968	436	95	162	179	1	1	48	96	96	240
+medmentions_full	T192	Receptor	1	830	797	33	18	5	8	5	0	0	5	8	5	0
+medmentions_full	T194	Archaeon	1	17	0	17	4	0	3	1	0	0	0	3	1	0
+medmentions_full	T195	Antibiotic	1	367	275	92	42	11	19	12	0	0	11	19	12	0
+medmentions_full	T196	Element, Ion, or Isotope	1	947	646	301	97	20	30	47	1	1	20	30	47	97
+medmentions_full	T197	Inorganic Chemical	1	774	575	199	76	18	26	32	1	1	18	26	32	76
+medmentions_full	T200	Clinical Drug	1	30	0	30	15	3	6	6	0	0	3	6	6	0
+medmentions_full	T201	Clinical Attribute	1	1222	1	1221	528	139	180	209	1	1	48	96	96	240
+medmentions_full	T203	Drug Delivery Device	1	13	0	13	1	0	0	1	0	0	0	0	1	0
+medmentions_full	T204	Eukaryote	1	989	2	987	139	34	46	59	1	1	34	46	59	139
+medmentions_full	UnknownType	UnknownType	0	1403	0	1403	623	155	220	248	1	0	48	96	96	0

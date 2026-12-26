@@ -1,0 +1,57 @@
+engine:
+  name: vllm
+  version: 0.20.1+cu129
+  tensor_parallel_size: 1
+  cuda_visible_devices: '0'
+  max_model_len: 4096
+  max_new_tokens: 32
+  gpu_memory_utilization: 0.88
+  max_num_seqs: 8
+  max_num_batched_tokens: 4096
+  generation_config: auto
+decode:
+  temperature: 0.0
+  top_p: 1.0
+  top_k: -1
+  min_p: 0.0
+  repetition_penalty: 1.0
+  presence_penalty: 0.0
+  frequency_penalty: 0.0
+  seed: 20261210
+  n: 1
+models:
+  Model01:
+    repo: Qwen/Qwen3-8B
+    revision: b968826d9c46dd6066d109eabc6255188de91218
+    precision: bf16
+    thinking: false
+    local_path: models/Model01_Qwen3-8B
+    enforce_eager: true
+  Model02:
+    repo: ibm-granite/granite-4.1-8b
+    revision: 1504002f650e656a0a3789d99574df12e3e94ed0
+    precision: bf16
+    thinking: not_applicable
+    local_path: models/Model02_Granite-4.1-8B
+    enforce_eager: true
+  Model03:
+    repo: zai-org/glm-4-9b-chat-hf
+    revision: 8599336fc6c125203efb2360bfaf4c80eef1d1bf
+    precision: bf16
+    thinking: not_applicable
+    local_path: models/Model03_GLM-4-9B-Chat-HF
+    enforce_eager: true
+  Model04:
+    repo: mistralai/Ministral-3-8B-Instruct-2512-BF16
+    revision: fb3313d27dd71163eb24636a1845883489b542f2
+    precision: bf16
+    thinking: not_applicable
+    local_path: models/Model04_Ministral-3-8B-BF16
+    enforce_eager: true
+    limit_mm_per_prompt:
+      image: 0
+scope:
+  experiment_version: tacl-r1.2
+  server: Single RTX 4090 24GB
+  note: single card TP=1; official BF16; main scoring accepts plain or exactly one
+    fenced object

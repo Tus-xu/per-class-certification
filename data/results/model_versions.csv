@@ -1,0 +1,5 @@
+﻿model_id,model_repository,model_revision,precision,model_license,model_thinking,tensor_parallel_size
+Model01,Qwen/Qwen3-8B,b968826d9c46dd6066d109eabc6255188de91218,bf16,Apache-2.0,False,1
+Model02,ibm-granite/granite-4.1-8b,1504002f650e656a0a3789d99574df12e3e94ed0,bf16,Apache-2.0,not_applicable,1
+Model03,zai-org/glm-4-9b-chat-hf,8599336fc6c125203efb2360bfaf4c80eef1d1bf,bf16,GLM-4 custom terms,not_applicable,1
+Model04,mistralai/Ministral-3-8B-Instruct-2512-BF16,fb3313d27dd71163eb24636a1845883489b542f2,bf16,Apache-2.0,not_applicable,1

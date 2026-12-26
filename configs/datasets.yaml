@@ -1,0 +1,89 @@
+# Frozen six-dataset benchmark matrix (upstream sources, SHA-256 hashes, and split boundaries)
+datasets:
+  CLINC150:
+    task: intent
+    k_full: 150
+    k_eligible: 147
+    source_split: official_train
+    inventory_total: 14539
+    source:
+      kind: github_raw_json
+      repo: clinc/oos-eval
+      commit: 828f8093932c8fe6ca7936c3d2e52903b1c523de
+      path: data/data_full.json
+      sha256: 36923c3705a59e08fe9c3883d8bc2dd966ef93e22cb78ac41171782a698d56e0
+      license: CC BY 3.0
+  BANKING77:
+    task: intent
+    k_full: 77
+    k_eligible: 72
+    source_split: official_train
+    inventory_total: 9690
+    source:
+      kind: github_raw_csv
+      repo: PolyAI-LDN/task-specific-datasets
+      commit: 57ec275d8078af65b7731c2a98be812d844a6d6b
+      files:
+        train.csv: b06e26ac675513959a63135f11b94ea7786ed02da65db93a5650d8838cbc664b
+        categories.json: 53261da888122daf2d120d925458631d9619e15d82e56052e7a42e535ce32b63
+      license: CC BY 4.0
+  MASSIVE_enUS:
+    task: intent
+    k_full: 60
+    k_eligible: 28
+    source_split: official_train
+    inventory_total: 3843
+    source:
+      kind: official_archive
+      uri: https://amazon-massive-nlu-dataset.s3.amazonaws.com/amazon-massive-dataset-1.0.tar.gz
+      sha256: 7df623fd2d300a4d235d6ee5bd396c9a28258d3a0ccb29abdb054506eba153f8
+      en_us_jsonl_sha256: c70f75c6a543a26e249ec383df67733ad9b1066f6c0406c2e04a3f03356e407e
+      license: CC BY 4.0
+  medmentions_full:
+    task: entity
+    k_full: 127
+    k_eligible: 94
+    source_split: official_train
+    inventory_total: 18692
+    source:
+      kind: github_corpus
+      repo: chanzuckerberg/MedMentions
+      commit: 14578232bb6cdf290fea9dd7fee60a3e01ee6fd5
+      corpus_sha256_reported: 95bebda2776e4cd8f59456af3d977eb7c640fa7997db64c112a18fb09158b1ce
+      license: CC0 (upstream PubMed/UMLS terms separately reviewed)
+  redocred:
+    task: relation
+    k_full: 96
+    k_eligible: 66
+    source_split: official_train
+    inventory_total: 11083
+    source:
+      kind: github_json
+      repo: tonytan48/Re-DocRED
+      commit: ccfb54f5ddf5836027c87badda10f6dfc56efaac
+      train_sha256: c40a137a1c57f3e2daaf5ebf511eaa1518f9305ffaa3052d46271921a91826f2
+      license: MIT (Wikipedia/Wikidata underlying terms separately reviewed)
+  maven:
+    task: event
+    k_full: 168
+    k_eligible: 128
+    source_split: official_train
+    inventory_total: 24860
+    source:
+      kind: github_release_or_mirror
+      repo: THU-KEG/MAVEN-dataset
+      revision: TO_BE_PINNED_AT_IMPLEMENTATION
+      sha256: TO_BE_PINNED_AT_IMPLEMENTATION
+      license: MIT (Wikipedia/FrameNet underlying terms separately reviewed)
+
+split:
+  domain: "tacl-r1\n{dataset_id}\n{group_id}"
+  boundaries:
+    pilot: 2**62
+    target: "6*2**64/10 = 11068046444225730969"
+    reserve_after: target
+
+eligibility:
+  min_groups: {pilot: 12, target: 24, reserve: 24}
+  min_classes: 8
+  min_share: 0.20

@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "per-class-certification"
+version = "0.1.0"
+description = "Per-class recall certification, coverage forecasting, and exact DP annotation budget allocation."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = [
+  "numpy>=1.24,<3",
+  "scipy>=1.10,<2",
+  "PyYAML>=6",
+  "pandas>=2.0,<3",
+  "pyarrow>=14",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7", "pytest-xdist>=3"]
+triage = ["scikit-learn>=1.3"]
+report = ["matplotlib>=3.8"]
+inference = ["vllm==0.20.1", "transformers>=4.57", "huggingface-hub>=0.25"]
+
+[project.scripts]
+per-class-cert = "per_class_cert.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-ra"

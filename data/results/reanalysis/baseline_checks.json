@@ -1,0 +1,10 @@
+{
+  "all_passed": true,
+  "panels": 24,
+  "E_rows": 720,
+  "D_rows": 144,
+  "allocation_vectors": 14544,
+  "numeric_checks": 6288,
+  "max_abs_diff": 8.881784197001252e-14,
+  "atol": 1e-08
+}

@@ -1,0 +1,52 @@
+# Frozen evaluation protocol for per-class certification, coverage forecasting, and DP allocation
+protocol_version: tacl-r1.1
+data_split_version: tacl-r1
+core_ids: [M01, E01, D01]
+source_split: official_train
+
+roles:
+  group_hash: sha256_tacl_r1_dataset_group_lf
+  pilot_fraction: 0.25
+  target_boundary: 0.60
+  min_distinct_groups: {pilot: 12, target: 24, reserve: 24}
+  max_inference_inventory: {pilot: 48, target: 96, reserve: 96}
+  eligible_min_classes: 8
+  eligible_min_share: 0.20
+
+n: {pilot: 12, pilot_secondary: 6, target: [12, 24], reserve_base: 12, reserve_max: 24}
+
+low_resource:
+  pilot: 6
+  target: [6, 12]
+  reserve_base: 6
+  reserve_max: 12
+  main_extra_per_class: 3
+  extra_per_class_grid: [0, 1, 2, 3, 4, 5, 6]
+
+certification:
+  method: exact_binomial_upper_tail
+  tau: "1 - 0.05^(1/24)"
+  tau_value: 0.1173461562
+  zero_hit_alpha: 0.05
+  family_alpha: 0.05
+  per_class_alpha: "0.025/K_full per formal Pilot or Reserve list"
+
+decision:
+  cost_unit: gold_instance
+  extra_per_eligible_class: [0, 3, 6, 9, 12]
+  main_extra_budget: "6*K_eligible"
+  b_max_per_eligible_class: 12
+  primary_prediction: tier3_plugin
+  inverse_targets_full_K: [0.25, 0.50, 0.75]
+
+randomization:
+  root_seed: 20261210
+  primary_index: 0
+  paired_repeats: 1000
+  repeated_pilot: 1000
+  repeated_d_replan: 100
+
+auxiliary:
+  inverse_targets_eligible_K: [0.50, 0.75, 0.90]
+  sensitivity_tau: 0.30
+  sensitivity_scope: appendix_all_cells_if_approved

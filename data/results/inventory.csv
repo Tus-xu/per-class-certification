@@ -1,0 +1,7 @@
+﻿dataset_id,task,k_full,k_eligible,pilot_capped_inventory,target_capped_inventory,reserve_capped_inventory,total,group_quality
+CLINC150,intent,150,147,3663,5005,5871,14539,Near-duplicate proxy with no worker identifiers
+BANKING77,intent,77,72,2471,3429,3790,9690,Near-duplicate proxy with no worker identifiers
+MASSIVE_enUS,intent,60,28,909,1255,1679,3843,Connected component of worker and near-duplicate links
+medmentions_full,entity,127,94,3941,7228,7523,18692,PubMed document (PMID)
+redocred,relation,96,66,2486,4147,4450,11083,Exact document title
+maven,event,168,128,5315,9701,9844,24860,Official document identifier
